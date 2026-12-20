@@ -2,7 +2,7 @@
 # EverFlavor AI | Capstone Portfolio
 
 **Eva Abou Harb**  
-**Houston Community College | AI & Robotics**  
+**Houston City College | AI & Robotics**  
 **Course:** ITAI 2277 – Capstone
 
 ## About Me

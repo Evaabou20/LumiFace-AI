@@ -6,6 +6,16 @@ LumiFace AI is an AI-powered facial enhancement and photo editing application th
 
 Built with Python, MediaPipe, OpenCV, NumPy, and Streamlit, LumiFace AI provides an interactive editing experience with adjustable enhancement controls, virtual makeup presets, facial reshaping, and before-and-after image comparisons.
 
+## 🌐 Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lumiface-ai.streamlit.app/)
+
+**[Launch LumiFace AI](https://lumiface-ai.streamlit.app/)**
+
+Explore LumiFace AI directly in your browser without installing any software.
+
+The application is deployed on Streamlit Community Cloud and integrates real-time facial landmark detection, customizable facial enhancements, virtual makeup, and interactive image comparisons.
+
 ## 🎯 Project Objectives
 
 - Develop an intelligent facial enhancement application.
@@ -340,6 +350,12 @@ LumiFace AI was tested locally on macOS using Python 3.13.5.
 | Model checksum verification | Passed |
 | Clean virtual environment installation | Passed |
 | Automatic high-resolution image resizing | Passed |
+| Streamlit Community Cloud deployment | Passed |
+| Linux dependency compatibility | Passed |
+| Cloud-based facial landmark detection | Passed |
+| Cloud-based facial enhancement | Passed |
+| Cloud-based interactive comparison | Passed |
+| Cloud-based PNG export | Passed |
 
 ### Testing Methodology
 
@@ -350,7 +366,7 @@ LumiFace AI was tested locally on macOS using Python 3.13.5.
 - Dependency compatibility testing
 - Model integrity verification
 
-These results reflect local prototype testing. Automated regression testing, broader image diversity testing, and cloud deployment validation remain future improvements.
+These results reflect manual functional testing on macOS and Streamlit Community Cloud. Automated regression testing, broader image diversity testing, concurrent-user testing, and long-term reliability evaluation remain future improvements.
 
 ## 🚀 Future Development
 
@@ -366,7 +382,8 @@ LumiFace AI is designed as an extensible computer vision application with opport
 - [ ] Mobile-friendly user interface
 - [ ] Automated unit and regression testing
 - [ ] Expanded cross-platform compatibility
-- [ ] Cloud deployment and scalability optimization
+- [x] Streamlit Community Cloud deployment
+- [ ] Multi-user load testing and scalability optimization
 
 ## 👩🏻‍💻 Developer
 

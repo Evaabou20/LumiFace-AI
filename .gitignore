@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+.venv-test/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+# Sensitive configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Personal photos and test images
+*.jpg
+*.jpeg
+*.png
+*.JPG
+*.JPEG
+*.PNG
+*.heic
+*.HEIC
+
+# Temporary files
+*.log
+*.tmp
+
+# Testing documents and temporary directories
+*.pdf
+temp/
+
+# Downloaded third-party AI model
+models/*.task

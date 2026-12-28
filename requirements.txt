@@ -1,0 +1,6 @@
+streamlit==1.68.0
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+mediapipe==1.5.0
+streamlit-image-comparison==0.0.4
